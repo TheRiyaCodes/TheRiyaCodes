@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Riya 👋
 
-<!--
-**TheRiyaCodes/TheRiyaCodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (AI & ML) Student
 
-Here are some ideas to get you started:
+🌱 Currently Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Python
+* Git & GitHub
+* AI & Machine Learning
+* Data Structures & Algorithms (DSA)
+
+🚀 Projects
+
+* AI Candidate Ranking Engine – An AI-based project for evaluating and ranking candidates.
+
+🎯 Goals for 2026
+
+* Build 10+ Projects
+* Master DSA Fundamentals
+* Contribute to Open Source
+* Secure a Software Development Internship
+* Strengthen Problem-Solving Skills
+
+💜 Learning today, building tomorrow.
+
+📈 Current Focus
+
+* Improving Programming Skills
+* Building Real-World Projects
+* Growing My GitHub Portfolio
+
+📫 Connect with Me
+
+- LinkedIn: [Riya](https://www.linkedin.com/in/riya-0686a7414)
+* 
